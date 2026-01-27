@@ -1,7 +1,7 @@
 # PacketSentinel 🛡️
 
 **PacketSentinel** is a high-performance, multi-threaded Network Analyzer and Signature-based Intrusion Detection System (IDS) developed in Python. It bridges the gap between raw data collection and proactive threat monitoring.
-
+![PacketSentinel Screenshot](sniffer.png)
 ## 🚀 Key Features
 * **Live Sniffing:** Real-time interception and decoding of IP, TCP, UDP, and ICMP packets.
 * **Intelligent IDS:** Automated detection of SYN Flood attacks and ICMP/Ping spikes with visual alerts.
